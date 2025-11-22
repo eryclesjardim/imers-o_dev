@@ -1,0 +1,145 @@
+[
+  {
+    "nome": "Nintendo Entertainment System (NES)",
+    "descricao": "O console que reviveu a indústria de videogames nos anos 80 e nos apresentou a clássicos como Super Mario Bros. e The Legend of Zelda.",
+    "data_criacao": "1983",
+    "link_oficial": "https://www.nintendo.com/nes-classic/",
+    "tags": [
+      "console de mesa",
+      "8-bit",
+      "retro",
+      "clássico"
+    ],
+    "top_games": [
+      "Super Mario Bros. 3",
+      "The Legend of Zelda",
+      "Metroid"
+    ],
+    "historia": "Lançado em 1983 no Japão como Famicom, o NES foi o responsável por revitalizar a indústria de videogames após o crash de 1983. Com seu design inovador e uma biblioteca de jogos que se tornaram clássicos instantâneos, ele estabeleceu o padrão para os futuros consoles de mesa e solidificou o nome da Nintendo como líder de mercado."
+  },
+  {
+    "nome": "Super Nintendo (SNES)",
+    "descricao": "A era de ouro dos 16-bit. Com gráficos e som aprimorados, trouxe joias como Super Metroid, Chrono Trigger e A Link to the Past.",
+    "data_criacao": "1990",
+    "link_oficial": "https://www.nintendo.com/snes-classic/",
+    "tags": [
+      "console de mesa",
+      "16-bit",
+      "retro",
+      "era de ouro"
+    ],
+    "top_games": [
+      "Chrono Trigger",
+      "Super Metroid",
+      "The Legend of Zelda: A Link to the Past"
+    ],
+    "historia": "O SNES, ou Super Famicom no Japão, marcou a gloriosa era dos 16-bit. Com sua paleta de cores vibrante, o chip de áudio S-SMP e o revolucionário 'Mode 7' que simulava gráficos 3D, o console foi palco de alguns dos RPGs e jogos de plataforma mais amados de todos os tempos, definindo uma geração."
+  },
+  {
+    "nome": "Nintendo 64",
+    "descricao": "O salto para o 3D! Revolucionou os games com seu controle analógico e mundos tridimensionais em Super Mario 64 e Ocarina of Time.",
+    "data_criacao": "1996",
+    "link_oficial": "https://www.nintendo.com/pt-br/switch/online-service/nintendo-64-nintendo-switch-online/",
+    "tags": [
+      "console de mesa",
+      "64-bit",
+      "3D",
+      "multiplayer local"
+    ],
+    "top_games": [
+      "The Legend of Zelda: Ocarina of Time",
+      "Super Mario 64",
+      "GoldenEye 007"
+    ],
+    "historia": "O Nintendo 64 foi a ousada entrada da Nintendo no mundo dos jogos 3D. Seu controle com o primeiro direcional analógico mudou para sempre a forma como interagimos com mundos virtuais. Foi o console que popularizou o multiplayer local para quatro jogadores, garantindo inúmeras noites de diversão com amigos."
+  },
+  {
+    "nome": "GameCube",
+    "descricao": "Um console compacto e poderoso com uma alça. Famoso por seus mini-discos e jogos como Metroid Prime e Super Smash Bros. Melee.",
+    "data_criacao": "2001",
+    "link_oficial": "https://www.nintendo.co.jp/ngc/",
+    "tags": [
+      "console de mesa",
+      "mini-disc",
+      "design único"
+    ],
+    "top_games": [
+      "Metroid Prime",
+      "The Legend of Zelda: The Wind Waker",
+      "Super Smash Bros. Melee"
+    ],
+    "historia": "Com um design cúbico e uma alça para transporte, o GameCube foi um console único. Apesar de competir em um mercado acirrado, ele entregou uma biblioteca de jogos aclamados pela crítica, conhecidos por sua profundidade e polimento. Seus mini-discos ópticos eram uma curiosidade, mas sua performance era inquestionável."
+  },
+  {
+    "nome": "Nintendo Wii",
+    "descricao": "Revolucionou a forma de jogar com seus controles de movimento (Wii Remote). Um fenômeno cultural que atraiu jogadores de todas as idades.",
+    "data_criacao": "2006",
+    "link_oficial": "https://www.nintendo.com/wii/",
+    "tags": [
+      "console de mesa",
+      "controles de movimento",
+      "inovador",
+      "casual"
+    ],
+    "top_games": [
+      "Super Mario Galaxy",
+      "The Legend of Zelda: Twilight Princess",
+      "Wii Sports"
+    ],
+    "historia": "O Wii quebrou todas as barreiras e redefiniu o que era ser um 'gamer'. Com o inovador Wii Remote, que capturava movimentos, ele atraiu um público totalmente novo, de crianças a idosos. 'Wii Sports' se tornou um fenômeno cultural, e o console provou que a diversão é mais importante que gráficos de ponta."
+  },
+  {
+    "nome": "Nintendo Switch",
+    "descricao": "O console híbrido que permite jogar na TV ou em qualquer lugar. Um sucesso estrondoso com uma biblioteca de jogos incrível.",
+    "data_criacao": "2017",
+    "link_oficial": "https://www.nintendo.com/pt-br/switch/",
+    "tags": [
+      "híbrido",
+      "portátil",
+      "console de mesa",
+      "moderno"
+    ],
+    "top_games": [
+      "The Legend of Zelda: Breath of the Wild",
+      "Super Mario Odyssey",
+      "Animal Crossing: New Horizons"
+    ],
+    "historia": "O Nintendo Switch é a síntese da filosofia da Nintendo: a liberdade de jogar como, onde e com quem você quiser. Sua natureza híbrida, que transita perfeitamente entre um console de mesa e um portátil, foi uma revolução. Com uma biblioteca de jogos que vai de grandes épicos a pérolas independentes, ele se tornou um dos consoles mais vendidos e amados da história."
+  },
+  {
+    "nome": "Game Boy",
+    "descricao": "O rei dos portáteis. Com sua tela verde e jogos viciantes como Tetris e Pokémon, definiu o conceito de jogar em qualquer lugar.",
+    "data_criacao": "1989",
+    "link_oficial": "https://www.nintendo.com/pt-br/switch/online-service/game-boy-nintendo-switch-online/",
+    "tags": [
+      "portátil",
+      "8-bit",
+      "icônico",
+      "retro"
+    ],
+    "top_games": [
+      "Tetris",
+      "Pokémon Red/Blue",
+      "The Legend of Zelda: Link's Awakening"
+    ],
+    "historia": "O Game Boy não foi o primeiro portátil, mas foi o que definiu o mercado para as décadas seguintes. Robusto, com uma bateria de longa duração e uma biblioteca de jogos viciante, ele se tornou um ícone cultural. Foi com ele que a febre Pokémon começou, conectando milhões de jogadores ao redor do mundo."
+  },
+  {
+    "nome": "Nintendo DS",
+    "descricao": "Inovador com suas duas telas, uma delas sensível ao toque. Abriu novas possibilidades de gameplay e foi um sucesso de vendas.",
+    "data_criacao": "2004",
+    "link_oficial": "https://www.nintendo.com/ds",
+    "tags": [
+      "portátil",
+      "duas telas",
+      "touchscreen",
+      "inovador"
+    ],
+    "top_games": [
+      "Pokémon HeartGold/SoulSilver",
+      "Chrono Trigger DS",
+      "New Super Mario Bros."
+    ],
+    "historia": "Com suas duas telas, uma delas sensível ao toque, o Nintendo DS abriu um universo de novas possibilidades de gameplay. Ele introduziu conceitos que se tornariam padrão na indústria e abrigou uma vasta e diversificada biblioteca de jogos, desde RPGs épicos a títulos casuais e educativos, tornando-se um dos consoles mais vendidos de todos os tempos."
+  }
+]
